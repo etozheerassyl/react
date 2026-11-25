@@ -110,6 +110,24 @@ jobs:
           mkdir -p "./dist/task 7"
           cp -r task-7/dist/* "./dist/task 7/"
 
+      - name: Build task-8
+        env:
+          VITE_FIREBASE_API_KEY: ${{ secrets.VITE_FIREBASE_API_KEY || vars.VITE_FIREBASE_API_KEY }}
+          VITE_FIREBASE_AUTH_DOMAIN: ${{ secrets.VITE_FIREBASE_AUTH_DOMAIN || vars.VITE_FIREBASE_AUTH_DOMAIN }}
+          VITE_FIREBASE_PROJECT_ID: ${{ secrets.VITE_FIREBASE_PROJECT_ID || vars.VITE_FIREBASE_PROJECT_ID }}
+          VITE_FIREBASE_STORAGE_BUCKET: ${{ secrets.VITE_FIREBASE_STORAGE_BUCKET || vars.VITE_FIREBASE_STORAGE_BUCKET }}
+          VITE_FIREBASE_MESSAGING_SENDER_ID: ${{ secrets.VITE_FIREBASE_MESSAGING_SENDER_ID || vars.VITE_FIREBASE_MESSAGING_SENDER_ID }}
+          VITE_FIREBASE_APP_ID: ${{ secrets.VITE_FIREBASE_APP_ID || vars.VITE_FIREBASE_APP_ID }}
+        run: |
+          cd task-8
+          npm ci
+          npm run build
+          cd ..
+          mkdir -p ./dist/task-8
+          cp -r task-8/dist/* ./dist/task-8/
+          mkdir -p "./dist/task 8"
+          cp -r task-8/dist/* "./dist/task 8/"
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

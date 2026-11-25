@@ -3,15 +3,27 @@ import React from 'react';
 export default function Projects() {
   const projects = [
     {
+      id: 8,
+      title: 'Aegis Core — Redux Toolkit & Offline PWA',
+      badge: 'Task 8 (Current Assignment)',
+      description:
+        'Refactored Aegis Core onto Redux Toolkit (configureStore, 4 feature slices, createAsyncThunk + extraReducers, and memoized createSelector pipelines) with normalized entity caching, AbortSignal stale-request defense, transient retries, 350ms debounced URL search, personalized watchlists & operator notes, Firebase Auth, and offline Service Worker.',
+      tags: ['Redux Toolkit', 'createAsyncThunk', 'createSelector', 'Firebase Auth', 'Offline PWA', 'Debounced URL Sync'],
+      github: 'https://github.com/etozheerassyl/react/tree/main/task-8',
+      demo: 'https://etozheerassyl.github.io/react/task-8/',
+      featured: true,
+      stats: 'Redux Toolkit • Async Thunks • Selectors',
+    },
+    {
       id: 7,
       title: 'Aegis Core — Installable Offline-First PWA',
-      badge: 'Task 7 (Current Assignment)',
+      badge: 'Task 7',
       description:
         'Converted Aegis Core into an installable Progressive Web App with manifest.json, 192×192 & 512×512 icons, hand-written Service Worker (versioned precache & update notification prompt), Cache-First & Network-First runtime caching, dedicated /offline route & fallback, and 320px+ mobile adaptation while preserving TanStack Query & Firebase Auth.',
       tags: ['Installable PWA', 'Service Worker', 'Runtime Caching', 'Offline Mode', 'Mobile 320px+', 'Firebase Auth'],
       github: 'https://github.com/etozheerassyl/react/tree/main/task-7',
       demo: 'https://etozheerassyl.github.io/react/task-7/',
-      featured: true,
+      featured: false,
       stats: 'PWA • Service Worker • Offline Ready',
     },
     {
