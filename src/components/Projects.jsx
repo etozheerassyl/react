@@ -3,15 +3,27 @@ import React from 'react';
 export default function Projects() {
   const projects = [
     {
+      id: 9,
+      title: 'AstraOps — Autonomous Robotics & Mission Dispatch PWA',
+      badge: 'End-Term Project',
+      description:
+        'Multi-entity autonomous robotics command platform featuring 120 robotic units, URL-synced debounced search & 6+ filters, full CRUD Field Missions, physics-backed Mission Dispatch & Outcome Simulator, Redux Toolkit slices & memoized selectors, Firebase Auth + Cloud Firestore per-UID profiles, interactive analytics dashboard, and offline-first Service Worker PWA.',
+      tags: ['React 19', 'Redux Toolkit', 'React Router v7', 'Firebase Auth & Firestore', 'Mission Simulator', 'Offline PWA'],
+      github: 'https://github.com/etozheerassyl/react/tree/main/endterm',
+      demo: 'https://etozheerassyl.github.io/react/endterm/',
+      featured: true,
+      stats: '120 Units • Mission CRUD • Dispatch Sim',
+    },
+    {
       id: 8,
       title: 'Aegis Core — Redux Toolkit & Offline PWA',
-      badge: 'Task 8 (Current Assignment)',
+      badge: 'Task 8',
       description:
         'Refactored Aegis Core onto Redux Toolkit (configureStore, 4 feature slices, createAsyncThunk + extraReducers, and memoized createSelector pipelines) with normalized entity caching, AbortSignal stale-request defense, transient retries, 350ms debounced URL search, personalized watchlists & operator notes, Firebase Auth, and offline Service Worker.',
       tags: ['Redux Toolkit', 'createAsyncThunk', 'createSelector', 'Firebase Auth', 'Offline PWA', 'Debounced URL Sync'],
       github: 'https://github.com/etozheerassyl/react/tree/main/task-8',
       demo: 'https://etozheerassyl.github.io/react/task-8/',
-      featured: true,
+      featured: false,
       stats: 'Redux Toolkit • Async Thunks • Selectors',
     },
     {

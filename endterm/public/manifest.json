@@ -1,0 +1,60 @@
+{
+  "id": "./",
+  "name": "AstraOps — Autonomous Robotics & Mission Dispatch",
+  "short_name": "AstraOps",
+  "description": "Autonomous robotics fleet registry, field mission CRUD, and multi-unit telemetry outcome simulator PWA.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#071018",
+  "background_color": "#071018",
+  "lang": "en",
+  "categories": ["productivity", "utilities", "science"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Autonomous Fleet Registry",
+      "short_name": "Fleet",
+      "url": "./#/items",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Mission Simulator",
+      "short_name": "Missions",
+      "url": "./#/missions",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Operations Dashboard",
+      "short_name": "Dashboard",
+      "url": "./#/dashboard",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
