@@ -1,0 +1,1 @@
+{"name":"AstraOps Autonomous Robotics REST API","version":"1.0.0","generatedAt":"2026-12-02T11:11:26.327Z","resources":{"robotsList":"api/robots.json","robotDetails":"api/robots/{id}.json","missions":"api/missions.json","dispatches":"api/dispatches.json"}}
